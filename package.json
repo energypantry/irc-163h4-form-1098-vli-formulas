@@ -1,0 +1,30 @@
+{
+  "name": "irc-163h4-form-1098-vli-formulas",
+  "version": "1.0.0",
+  "description": "Auditable MIT-licensed reference implementation of IRC §163(h)(4) auto loan interest deduction (IRS Schedule 1-A Part IV round-UP phase-out, 2026 Rev. Proc. 2025-32 brackets, Form 1098-VLI thresholds) and ISO 3779 VIN / <14,000 lb GVWR / 7-prefix U.S. WMI validation.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://vin.agenticsop.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/energypantry/irc-163h4-form-1098-vli-formulas.git"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./tax163h4": "./src/tax163h4.js",
+    "./vin": "./src/vin-iso3779.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "irc-163h4",
+    "form-1098-vli",
+    "schedule-1-a",
+    "auto-loan-interest-deduction",
+    "iso-3779",
+    "vin-validator",
+    "nhtsa-vpic",
+    "tax-calculator"
+  ]
+}
