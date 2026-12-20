@@ -1,6 +1,6 @@
 # IRC §163(h)(4) & Form 1098-VLI Statutory Formulas
 
-Auditable, zero-dependency, MIT-licensed JavaScript reference implementation of the **U.S. Auto Loan Interest Tax Deduction** (**IRC §163(h)(4)**, Pub. L. 119-21, tax years 2025–2028), **IRS Schedule 1-A Part IV**, **Form 1098-VLI**, and **ISO 3779 VIN / `< 14,000 lb` GVWR** verification.
+Auditable, zero-dependency, source-available ([MITNC-1.0](LICENSE)) JavaScript reference implementation of the **U.S. Auto Loan Interest Tax Deduction** (**IRC §163(h)(4)**, Pub. L. 119-21, tax years 2025–2028), **IRS Schedule 1-A Part IV**, **Form 1098-VLI**, and **ISO 3779 VIN / `< 14,000 lb` GVWR** verification.
 
 Powers the live NHTSA VIN checker & 2026 refund calculator at **[vin.agenticsop.app](https://vin.agenticsop.app/)** ([Methodology](https://vin.agenticsop.app/methodology/) · [Structured Facts JSON](https://vin.agenticsop.app/api/1098vli-facts.json)).
 
@@ -52,3 +52,9 @@ const tax = calculateSchedule1APartIV({
 - U.S. DOT NHTSA vPIC API (`https://vpic.nhtsa.dot.gov/api/`)
 
 > Educational reference implementation only; not affiliated with the IRS, U.S. Treasury, or NHTSA.
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE): MIT-style terms for everyone except Anthropic, PBC, its affiliates, and its products and pipelines when operating for Anthropic's benefit. You may still use Claude or other tools on this code for your own purposes.
+
+This is a source-available license, not an OSI-approved open source license. Versions published before this change remain available under the MIT License.
